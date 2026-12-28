@@ -157,8 +157,7 @@
 #urlbar-go-button,
 .search-go-button,
 #tracking-protection-icon-container,
-#identity-icon-box,
-#trust-icon-container {
+#identity-icon-box {
   padding-inline: var(--uc-urlbar-icon-inline-padding) !important;
   width: calc(var(--uc-urlbar-icon-inline-padding) * 2 + 16px) !important;
 }
