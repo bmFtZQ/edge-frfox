@@ -562,6 +562,30 @@
 /* #endregion */
 
 /*
+  MARK: Continuous tab group indicator
+*/
+
+/* Connect group-line segments across all tabs. */
+#tabbrowser-tabs[orient="horizontal"]
+tab-group:not([collapsed]) > .tabbrowser-tab
+> .tab-stack > .tab-background > .tab-group-line {
+  inset-inline: calc(-1 * var(--tab-border-radius)) !important;
+  inset-block-start: var(--tab-group-line-toolbar-border-distance) !important;
+  border-radius: 0 !important;
+}
+
+/* Round only the far-right end of the group. */
+#tabbrowser-tabs[orient="horizontal"]
+tab-group:not([collapsed]) > .tabbrowser-tab:last-of-type
+> .tab-stack > .tab-background > .tab-group-line {
+  inset-inline-start: calc(-1 * var(--tab-border-radius)) !important;
+  inset-inline-end: calc(var(--tab-border-radius) / 2) !important;
+  border-start-end-radius: calc(var(--tab-group-line-thickness) / 2) !important;
+  border-end-end-radius: calc(var(--tab-group-line-thickness) / 2) !important;
+}
+/* #endregion */
+
+/*
   MARK: Tab separators
 */
 /* #region */
